@@ -2,8 +2,8 @@
 
 Full-Stack Engineer from Bengaluru, India. I build across the stack: web, mobile, and desktop, usually with an AI angle.
 
-- Currently hacking on **CogniFlow**, a privacy-first study companion
-- Open to freelance work: web apps, mobile apps, AI integrations
+- **CogniFlow** phase 1 is done: a privacy-first study companion, now building what comes next
+- Open to freelance work: web apps, mobile apps, desktop apps, AI integrations
 - I like shipping small, useful tools that respect the user
 
 ## Projects
@@ -31,8 +31,8 @@ Full-Stack Engineer from Bengaluru, India. I build across the stack: web, mobile
 ## Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Patwaji&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Patwaji&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Patwaji&theme=tokyonight" alt="GitHub stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Patwaji&theme=tokyonight" alt="Top languages" height="165" />
 </p>
 
 ## Reach Me
