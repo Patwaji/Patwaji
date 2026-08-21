@@ -1,6 +1,6 @@
 # Suryansh Patwa
 
-Research engineer. I write the protocol first, then build the thing that runs it.
+I build the whole thing, then write down why. Rust, TypeScript, on-device ML.
 
 Currently at [Kalp Intelligence](https://kalpintelligence.com) in Bengaluru, shipping production apps used by around 9,000 people.
 
