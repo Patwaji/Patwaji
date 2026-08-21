@@ -6,7 +6,7 @@ Currently at [Kalp Intelligence](https://kalpintelligence.com) in Bengaluru, shi
 
 ## What I'm working on
 
-**[CogniFlow](https://github.com/Patwaji/cogniflow)** reads cognitive load off a plain webcam: pupil dynamics, blink behaviour, gaze stability, facial tension. Everything runs on-device and no video leaves the machine.
+**[CogniFlow](https://github.com/Patwaji/cogniflow)** estimates four coarse attention states off a plain webcam — focused, drifting, drowsy, away — from head direction, eye-closure and presence. It deliberately does not claim to measure cognitive load. Everything runs on-device and no video leaves the machine.
 
 The study protocol is written and pre-registered. It has not been run yet, which is currently the interesting problem.
 
