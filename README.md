@@ -2,8 +2,6 @@
 
 I build the whole thing, then write down why. Rust, TypeScript, on-device ML.
 
-Currently at [Kalp Intelligence](https://kalpintelligence.com) in Bengaluru, shipping production apps used by around 9,000 people.
-
 ## What I'm working on
 
 **[CogniFlow](https://github.com/Patwaji/cogniflow)** estimates four coarse attention states off a plain webcam: focused, drifting, drowsy, away. It reads them from head direction, eye-closure and presence, and deliberately does not claim to measure cognitive load. Everything runs on-device and no video leaves the machine.
